@@ -14,7 +14,7 @@ Every release ships with a **zero-dependency standalone verification script**, e
 
 ---
 
-## Space Dealer: Published Astronomy Releases (11 Open-Data Studies)
+## Space Dealer: Published Astronomy Releases (12 Open-Data Studies)
 
 | ID | Release & Headline Finding | Permanent DOI / Paper | Repository |
 | --- | --- | --- | --- |
@@ -29,6 +29,7 @@ Every release ships with a **zero-dependency standalone verification script**, e
 | **`AS-009`** | **Gaia DR4 x 8-Year TESS Transit Audit, `60.2%` Period-Alias Discovery & 4 Platinum GPU-SMC Candidates:** `133/221` (`60.2%`) confirmed planets in `vari_planetary_transit` carry non-harmonic period aliases; kills `84/91` bright uncatalogued TESS dips as EBs/pixel blends; validates 4 Platinum bright giant-planet candidates (`FPP_95 <= 5.2e-4`, `NFPP_95 = 0`), including pulsating `delta Scuti` host `DR4 2925716127016976000` (`0.6"` WCS) and `nss_acceleration_astro` host `DR4 5391265502266355328` (`71` quiet Gaia RVs) | [Read Paper](https://slopdealer.com/research/papers/as-009/) *(Zenodo sync pending)* | [space-dealer-dr4-tess-transit-discovery](https://github.com/slopdealer/space-dealer-dr4-tess-transit-discovery) |
 | **`AS-010`** | **Gaia DR4 Binary Asteroid Retrograde Spin-Pole Sign-Flip Bug & `718`-Body Characterization:** Exposes omitted minus sign on `130/242` Gaia-imported retrograde poles in `astrometric_satellite_phys_model` (`0/55,539` `sso_source` latitudes are negative), collapsing an artificial `76.0%` prograde excess (`p = 7.5e-32`) to `49.5%` (`p = 0.857`), plus `1:10` `H`-matched shape/pole/family physics | [Read Paper](https://slopdealer.com/research/papers/as-010/) *(Zenodo sync pending)* | [space-dealer-dr4-binary-asteroid-poles](https://github.com/slopdealer/space-dealer-dr4-binary-asteroid-poles) |
 | **`AS-011`** | **Day-4 Gaia DR4 Pipeline Traps & `60,000`-Quasar Parallax Zero-Point Map:** `119/4,495` (`2.65%`, `153` planets) confirmed exoplanet hosts lost DR3 `source_id` in DR4 (`116` re-resolved); `gaia_source.ruwe IS NULL` deletes `75%-100%` of NSS solutions (`100%` recoverable in `all_source_astrometry`); `tentative_parallax_bias` leaves `-27.2 +/- 8.4 uas` at `G >= 20.5` and `-75.0 +/- 14.4 uas` (`5.23 sigma`) at `BP-RP >= 1.4` | [Read Paper](https://slopdealer.com/research/papers/as-011/) *(Zenodo sync pending)* | [space-dealer-dr4-pipeline-traps-zp](https://github.com/slopdealer/space-dealer-dr4-pipeline-traps-zp) |
+| **`AS-012`** | **Gaia DR4 `nss_masses` White-Dwarf Trap & 649 Detached Cooling-Track Orbits:** Documents `649/649` (`100%`) `m2 = NULL` & hardcoded `m1 = 0.65 M_sun` trap (`54` massive WDs suppressed by `>= +0.20 M_sun`, `77.7%` `ruwe = NULL`), blindly recovers `Gaia BH21` (`10.37 M_sun`, `70 sigma`), isolates `3` uncatalogued super-Chandrasekhar detached `WD + NS` candidates (`1.49-1.53 M_sun`, `0/18` X-ray/radio/pulsar), and finds an honest eccentricity null across `288` Gold dark orbits (`p = 0.174`) | [Read Paper](https://slopdealer.com/research/papers/as-012/) | [space-dealer-dr4-wd-compact-binaries](https://github.com/slopdealer/space-dealer-dr4-wd-compact-binaries) |
 
 ### Highlighted Discovery Figures
 
