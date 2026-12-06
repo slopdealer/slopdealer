@@ -14,7 +14,7 @@ Every release ships with a **zero-dependency standalone verification script**, e
 
 ---
 
-## Space Dealer: Published Astronomy Releases (8 Open-Data Studies)
+## Space Dealer: Published Astronomy Releases (11 Open-Data Studies)
 
 | ID | Release & Headline Finding | Permanent DOI / Paper | Repository |
 | --- | --- | --- | --- |
@@ -26,6 +26,9 @@ Every release ships with a **zero-dependency standalone verification script**, e
 | **`AS-006`** | **15 Uncatalogued Gaia DR4 Dormant Neutron-Star & Lower-Mass-Gap Binary Candidates:** `3` heavy-NS/mass-gap (`2.10-2.27 M_sun`, led by halo `J1959-1211`) + `12` canonical NS (`1.37-1.68 M_sun`), `0/15` X-ray/radio hits (`eRASS1-DE`/`ROSAT`), `15/15` clean WISE photospheres, independent DR4 `rvs_two_body_orbit` confirmation on `#04 J1414-3447` (`0.8%` period match), and `Gaia BH1/BH2/BH3` `spurious_signal` benchmark | [Read Paper](https://slopdealer.com/research/papers/as-006/) *(Zenodo sync pending)* | [space-dealer-dr4-dormant-ns-catalog](https://github.com/slopdealer/space-dealer-dr4-dormant-ns-catalog) |
 | **`AS-007`** | **Priority-1 Uncatalogued Lensed Quasar Candidate `DR4Gaia_J1008+1944` & Exact-`int64` Gaia DR4 GravLens Audit:** Eliminates nullable `float64` ID-truncation trap hiding `38-104 sigma` stellar interlopers, blindly recovers `FBQ 0951+2635` & `SDSS J1001+5027`, and isolates `J1008+1944` (`1.270"`, `PSF+PSF` + `+4.39 sigma` red `z`-band lens residual, `1,162`-epoch ZTF AGN variability, WISE AGN color, `eRASS1` match) | [Read Paper](https://slopdealer.com/research/papers/as-007/) *(Zenodo sync pending)* | [space-dealer-dr4-lensed-quasar-j1008](https://github.com/slopdealer/space-dealer-dr4-lensed-quasar-j1008) |
 | **`AS-008`** | **All-Sky Gaia DR4 x 8-Year TESS Self-Lensing Census & `nss_masses` EB Audit:** Honest null on TESS self-lensing (`0/21` survived 7-check WCS TPF gauntlet; `f_SL,95 < 66.7%`), live 117-star DR4 `J2017.5` ephemeris proof (`med |dt| = 0.823 d`, `97.4%` within `2 sigma`), `66-77%` unflagged luminous-EB contamination in `nss_masses` `fluxratio <= 0.05` (`114/117` missed by `vari_eclipsing_binary`), and `375`-star `2027-2030` PLATO catalog | [Read Paper](https://slopdealer.com/research/papers/as-008/) *(Zenodo sync pending)* | [space-dealer-dr4-tess-self-lensing](https://github.com/slopdealer/space-dealer-dr4-tess-self-lensing) |
+| **`AS-009`** | **Gaia DR4 x 8-Year TESS Transit Audit, `60.2%` Period-Alias Discovery & 4 Platinum GPU-SMC Candidates:** `133/221` (`60.2%`) confirmed planets in `vari_planetary_transit` carry non-harmonic period aliases; kills `84/91` bright uncatalogued TESS dips as EBs/pixel blends; validates 4 Platinum bright giant-planet candidates (`FPP_95 <= 5.2e-4`, `NFPP_95 = 0`), including pulsating `delta Scuti` host `DR4 2925716127016976000` (`0.6"` WCS) and `nss_acceleration_astro` host `DR4 5391265502266355328` (`71` quiet Gaia RVs) | [Read Paper](https://slopdealer.com/research/papers/as-009/) *(Zenodo sync pending)* | [space-dealer-dr4-tess-transit-discovery](https://github.com/slopdealer/space-dealer-dr4-tess-transit-discovery) |
+| **`AS-010`** | **Gaia DR4 Binary Asteroid Retrograde Spin-Pole Sign-Flip Bug & `718`-Body Characterization:** Exposes omitted minus sign on `130/242` Gaia-imported retrograde poles in `astrometric_satellite_phys_model` (`0/55,539` `sso_source` latitudes are negative), collapsing an artificial `76.0%` prograde excess (`p = 7.5e-32`) to `49.5%` (`p = 0.857`), plus `1:10` `H`-matched shape/pole/family physics | [Read Paper](https://slopdealer.com/research/papers/as-010/) *(Zenodo sync pending)* | [space-dealer-dr4-binary-asteroid-poles](https://github.com/slopdealer/space-dealer-dr4-binary-asteroid-poles) |
+| **`AS-011`** | **Day-4 Gaia DR4 Pipeline Traps & `60,000`-Quasar Parallax Zero-Point Map:** `119/4,495` (`2.65%`, `153` planets) confirmed exoplanet hosts lost DR3 `source_id` in DR4 (`116` re-resolved); `gaia_source.ruwe IS NULL` deletes `75%-100%` of NSS solutions (`100%` recoverable in `all_source_astrometry`); `tentative_parallax_bias` leaves `-27.2 +/- 8.4 uas` at `G >= 20.5` and `-75.0 +/- 14.4 uas` (`5.23 sigma`) at `BP-RP >= 1.4` | [Read Paper](https://slopdealer.com/research/papers/as-011/) *(Zenodo sync pending)* | [space-dealer-dr4-pipeline-traps-zp](https://github.com/slopdealer/space-dealer-dr4-pipeline-traps-zp) |
 
 ### Highlighted Discovery Figures
 
@@ -48,18 +51,18 @@ Every release ships with a **zero-dependency standalone verification script**, e
   </tr>
   <tr>
     <td width="50%" align="center">
-      <a href="https://slopdealer.com/research/papers/as-008/">
-        <img src="https://raw.githubusercontent.com/slopdealer/space-dealer-dr4-tess-self-lensing/main/fig1_dr4_tess_census_eb_and_limits.png" alt="AS-008 Gaia DR4 x TESS self-lensing census figure" width="100%" />
+      <a href="https://slopdealer.com/research/papers/as-011/">
+        <img src="https://raw.githubusercontent.com/slopdealer/space-dealer-dr4-pipeline-traps-zp/main/figures/fig1_dr4_ruwe_null_and_id_churn.png" alt="AS-011 Gaia DR4 RUWE=NULL silent deletion and exoplanet ID churn" width="100%" />
       </a>
       <br />
-      <b>AS-008:</b> 117-star Gaia DR4 <code>J2017.5</code> ephemeris proof, <code>66-77%</code> luminous-EB contamination in <code>nss_masses</code>, and 375-star PLATO self-lensing catalog
+      <b>AS-011:</b> Gaia DR4 <code>RUWE = NULL</code> silent deletion across <code>9.29M</code> NSS rows and <code>119</code> re-indexed confirmed exoplanet hosts (<code>153</code> planets)
     </td>
     <td width="50%" align="center">
-      <a href="https://slopdealer.com/research/papers/as-005/">
-        <img src="https://raw.githubusercontent.com/slopdealer/space-dealer-dr4-cold-jupiter-coplanarity/main/fig1_fullsky_coplanarity_and_debiasing.png" alt="AS-005 Gaia DR4 full-sky cold-Jupiter 3D coplanarity figure" width="100%" />
+      <a href="https://slopdealer.com/research/papers/as-009/">
+        <img src="https://raw.githubusercontent.com/slopdealer/space-dealer-dr4-tess-transit-discovery/main/figures/fig2_platinum_dr4_tess_discoveries.png" alt="AS-009 four Platinum GPU-SMC validated Gaia DR4 x TESS giant-planet candidates" width="100%" />
       </a>
       <br />
-      <b>AS-005:</b> Full-sky Gaia DR4 3D coplanarity across <code>n = 45</code> substellar hosts (<code>5.96 sigma</code> debiased, <code>80 M_Jup</code> boundary)
+      <b>AS-009:</b> Four Platinum GPU-SMC validated Gaia DR4 x 8-year TESS giant-planet candidates (<code>FPP_95 &lt;= 5.2e-4</code>, <code>60.2%</code> DR4 period-alias audit)
     </td>
   </tr>
 </table>
