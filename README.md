@@ -19,8 +19,9 @@ Every release ships with a **zero-dependency standalone verification script**, e
 | ID | Release & Headline Finding | Permanent DOI / Paper | Repository |
 | --- | --- | --- | --- |
 | **`AS-001`** | **Uncatalogued Inner Super-Earth Candidate `TOI-4647 c`** (`1.51 +/- 0.12 R_Earth`, `P = 3.293 d`, `FPP = 0.26%`, `12,752:1` 2D pixel odds, blind Sector 70 recovery) orbiting a bright `V = 10.07` solar-type star 381 ly away | [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24887360-blue?style=flat-square)](https://zenodo.org/records/24887360) [Read Paper](https://slopdealer.com/research/papers/as-001/) | [space-dealer-toi4647-c](https://github.com/slopdealer/space-dealer-toi4647-c) |
-| **`AS-002`** | **Gaia DR4 `SB2` x TESS Dynamical Masses & Short-Period (`P <= 5.2 d`) Bias:** Sub-`0.3%` model-independent masses on `AL Dor` at `P >= 10 d`, plus a `5/6` (`p = 0.0152`) systematic `sin^3 i > 1.02` line-blending bias below `5.2 d` (up to `+10.1%` on `EK Cep`) | [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24887362-blue?style=flat-square)](https://zenodo.org/records/24887362) | [space-dealer-dr4-sb2-bias](https://github.com/slopdealer/space-dealer-dr4-sb2-bias) |
-| **`AS-004`** | **Cross-Domain Contradiction Audit of `4,828` TESS Planet Candidates vs Gaia DR4:** `51` clean multi-instrument contradictions across 7 surveys; `7/15` top finalists resolved by live 66-month Gaia DR4 orbits/accelerations, leaving `8` open observational mysteries | Public Dataset (`v1.0.0` pending) | [space-dealer-tess-dr4-audit](https://github.com/slopdealer/space-dealer-tess-dr4-audit) |
+| **`AS-002`** | **Gaia DR4 `SB2` x TESS Dynamical Masses & Short-Period (`P <= 5.2 d`) Bias:** Sub-`0.3%` model-independent masses on `AL Dor` at `P >= 10 d`, plus a `5/6` (`p = 0.0152`) systematic `sin^3 i > 1.02` line-blending bias below `5.2 d` (up to `+10.1%` on `EK Cep`) | [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24887362-blue?style=flat-square)](https://zenodo.org/records/24887362) [Read Paper](https://slopdealer.com/research/papers/as-002/) | [space-dealer-dr4-sb2-bias](https://github.com/slopdealer/space-dealer-dr4-sb2-bias) |
+| **`AS-003`** | **Independent 6-Sector TESS & Gemini-South Zorro Validation of `TOI-6284.03`** (crediting prior discovery `Tschudi 2026`): adds Sectors 62 & 90 + live 8 m Zorro limits (`FPP = 0.0342%`, `1.96e10:1` pixel odds, `10^5`-orbit stability) | [Read Paper](https://slopdealer.com/research/papers/as-003/) (Zenodo DOI pending) | [space-dealer-toi6284-03](https://github.com/slopdealer/space-dealer-toi6284-03) |
+| **`AS-004`** | **Cross-Domain Contradiction Audit of `4,828` TESS Planet Candidates vs Gaia DR4:** `51` clean multi-instrument contradictions across 9 domains; `7/15` top finalists resolved by live 66-month Gaia DR4 orbits/accelerations, leaving `8` open observational mysteries | [Read Paper](https://slopdealer.com/research/papers/as-004/) (Zenodo DOI pending) | [space-dealer-tess-dr4-audit](https://github.com/slopdealer/space-dealer-tess-dr4-audit) |
 | **`AS-005`** | **Gaia DR4 Full-Sky Cold-Jupiter & Brown-Dwarf 3D Coplanarity (`n = 45`):** `28/45` (`62.2%`) within `10 deg` of edge-on (`5.96 sigma` after `10,000`-orbit 1D along-scan debiasing; confirmed-only `sigma_3D = 12.5 deg`), in-plane eccentricity heating (`p = 0.0230`), sharp `80 M_Jup` mass boundary vs `95` stellar binaries (`p = 5.54e-04`), plus `131` bright edge-on unlinked TESS analog targets | [Read Paper](https://slopdealer.com/research/papers/as-005/) (Zenodo DOI pending) | [space-dealer-dr4-cold-jupiter-coplanarity](https://github.com/slopdealer/space-dealer-dr4-cold-jupiter-coplanarity) |
 
 ### Highlighted Discovery Figures
@@ -28,14 +29,14 @@ Every release ships with a **zero-dependency standalone verification script**, e
 <table>
   <tr>
     <td width="50%" align="center">
-      <a href="https://github.com/slopdealer/space-dealer-toi4647-c">
+      <a href="https://slopdealer.com/research/papers/as-001/">
         <img src="https://raw.githubusercontent.com/slopdealer/space-dealer-toi4647-c/main/fig1_toi4647_validation.png" alt="AS-001 TOI-4647 c validation figure" width="100%" />
       </a>
       <br />
       <b>AS-001:</b> Uncatalogued <code>1.51 R_Earth</code> inner super-Earth candidate <code>TOI-4647 c</code> (<code>P = 3.293 d</code>, <code>FPP = 0.26%</code>)
     </td>
     <td width="50%" align="center">
-      <a href="https://github.com/slopdealer/space-dealer-dr4-sb2-bias">
+      <a href="https://slopdealer.com/research/papers/as-002/">
         <img src="https://raw.githubusercontent.com/slopdealer/space-dealer-dr4-sb2-bias/main/fig1_dr4_sb2_masses_and_bias.png" alt="AS-002 Gaia DR4 SB2 bias figure" width="100%" />
       </a>
       <br />
