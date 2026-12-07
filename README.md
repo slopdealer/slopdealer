@@ -16,6 +16,9 @@ Every release ships with a **zero-dependency standalone verification script**, e
 
 ## Space Dealer: Published Astronomy Releases (32 Open-Data Studies)
 
+> **Interactive Tools & Community Guides:** [Space Dealer Interactive Sky Atlas](https://slopdealer.com/tools/sky-atlas/) (277 verified sky objects & vetted candidates) | [Gaia DR4 Bugs & Selection Traps Field Guide](https://slopdealer.com/research/gaia-dr4-bugs-guide/) (20 reproducible DR4 bugs & traps with copy-paste ADQL workarounds)
+
+
 | ID | Release & Headline Finding | Permanent DOI / Paper | Repository |
 | --- | --- | --- | --- |
 | **`AS-001`** | **Uncatalogued Inner Super-Earth Candidate `TOI-4647 c`** (`1.51 +/- 0.12 R_Earth`, `P = 3.293 d`, `FPP = 0.26%`, `12,752:1` 2D pixel odds, blind Sector 70 recovery) orbiting a bright `V = 10.07` solar-type star 381 ly away | [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24887360-blue?style=flat-square)](https://zenodo.org/records/24887360) [Read Paper](https://slopdealer.com/research/papers/as-001/) | [space-dealer-toi4647-c](https://github.com/slopdealer/space-dealer-toi4647-c) |
