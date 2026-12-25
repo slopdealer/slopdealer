@@ -5,7 +5,7 @@
 [![Location](https://img.shields.io/badge/Location-Perth%2C%20WA%2C%20Australia-374151?style=flat-square)](https://slopdealer.com)
 [![License: MIT](https://img.shields.io/badge/License-MIT-16a34a?style=flat-square)](https://opensource.org/licenses/MIT)
 
-Independent open-science and high-performance systems lab led by **Sean Russell** in Perth, Western Australia.
+Independent open-science and high-performance systems lab in Perth, Western Australia.
 
 - **Space Dealer** mines public space-telescope and multi-wavelength archives (NASA TESS, ESA Gaia DR4, Legacy Surveys DR10, eROSITA eRASS1, ZTF, ExoFOP, DEBCat, APOGEE, HARPS) for uncatalogued exoplanets, compact remnants, gravitational lenses, empirical catalog calibrations, and multi-instrument anomalies.
 - **Slop Dealer** builds drop-in faster, lower-memory open-source systems tools backed by reproducible benchmarks and bit-exact verification.
