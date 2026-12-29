@@ -14,6 +14,16 @@ Every release ships with a **zero-dependency standalone verification script**, e
 
 ---
 
+## Maths
+
+### [Watkins’s conjecture and extra powers of two in quadratic twists](https://github.com/slopdealer/watkins-quadratic-twists)
+
+Of the 356,940 elliptic curves in the study, 167 met Watkins’s predicted divisibility exactly. Each had conductor four times an odd prime or four times the square of an odd prime. The preprint gives a bound for quadratic twists and rank certificates for all 167 curves. The general question remains open.
+
+[Read the paper](https://slopdealer.com/research/papers/nt-001/) · [Code and data](https://github.com/slopdealer/watkins-quadratic-twists) · [Download v1.0.0](https://github.com/slopdealer/watkins-quadratic-twists/releases/tag/v1.0.0)
+
+---
+
 ## Space Dealer: Published Astronomy Releases (46 Open-Data Studies)
 
 > **Interactive Tools & Community Guides:** [Space Dealer Interactive Sky Atlas](https://slopdealer.com/tools/sky-atlas/) (277 verified sky objects & vetted candidates) | [Gaia DR4 Bugs & Selection Traps Field Guide](https://slopdealer.com/research/gaia-dr4-bugs-guide/) (20 reproducible DR4 bugs & traps with copy-paste ADQL workarounds)
