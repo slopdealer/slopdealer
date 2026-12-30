@@ -18,9 +18,9 @@ Every release ships with a **zero-dependency standalone verification script**, e
 
 ### [Watkins’s conjecture and extra powers of two in quadratic twists](https://github.com/slopdealer/watkins-quadratic-twists)
 
-Of the 356,940 elliptic curves in the study, 167 met Watkins’s predicted divisibility exactly. Each had conductor four times an odd prime or four times the square of an odd prime. The preprint gives a bound for quadratic twists and rank certificates for all 167 curves. The general question remains open.
+Of 356,940 curves in the study, 167 meet Watkins’s predicted bound exactly. Every nonidentity quadratic twist of those 167 gains at least one extra factor of two. A separate proof covers all twists of six rank-four curves. The general conjecture remains open.
 
-[Read the paper](https://slopdealer.com/research/papers/nt-001/) · [Code and data](https://github.com/slopdealer/watkins-quadratic-twists) · [Download v1.0.0](https://github.com/slopdealer/watkins-quadratic-twists/releases/tag/v1.0.0)
+[Read the paper](https://slopdealer.com/research/papers/nt-001/) · [Code and data](https://github.com/slopdealer/watkins-quadratic-twists) · [Lean checks](https://github.com/slopdealer/watkins-quadratic-twists/tree/v1.1.0/lean) · [Download v1.1.0](https://github.com/slopdealer/watkins-quadratic-twists/releases/tag/v1.1.0)
 
 ---
 
